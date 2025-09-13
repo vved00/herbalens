@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:fillViewport="true"
+    android:id="@+id/r5x7tayw2iea"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF54be98"
+    android:paddingVertical="26dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    tools:context="encyclopedia">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/Information"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="INFORMATION PANEL"
+            android:textColor="#000000"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="-9dp" />
+
+        <ImageView
+            android:id="@+id/PlantImage"
+            android:layout_width="245dp"
+            android:layout_height="281dp"
+            android:src="@drawable/betel"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="-16dp" />
+
+        <TextView
+            android:id="@+id/PlantName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Betel"
+            android:textColor="#000000"
+            android:textColorHighlight="#090000"
+            android:textColorHint="#000000"
+            android:textColorLink="#000000"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:layout_editor_absoluteX="272dp"
+            tools:layout_editor_absoluteY="45dp" />
+
+        <TextView
+            android:id="@+id/SciName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Piper Betle"
+            android:textColor="#000000"
+            android:textStyle="bold|italic"
+            tools:layout_editor_absoluteX="272dp"
+            tools:layout_editor_absoluteY="76dp" />
+
+        <TextView
+            android:id="@+id/Info"
+            android:layout_width="382dp"
+            android:layout_height="96dp"
+            android:text="Commonly known as betel vine belongs to the family Piperaceae. It is a popular medicinal plant in Asia. The leaf is the most widely used and studied part of the betel vine."
+            android:textColor="#020000"
+            android:textIsSelectable="false"
+            android:textSize="15sp"
+            android:textStyle="normal"
+            android:typeface="normal"
+            tools:layout_editor_absoluteX="14dp"
+            tools:layout_editor_absoluteY="241dp" />
+
+        <TextView
+            android:id="@+id/uses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Uses:"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="365dp" />
+
+        <TextView
+            android:id="@+id/Uses2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stimulant, Antiseptic, and Breath-Freshener."
+            android:textColor="#000000"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            tools:layout_editor_absoluteX="15dp"
+            tools:layout_editor_absoluteY="400dp" />
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Benefits: "
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:layout_editor_absoluteX="14dp"
+            tools:layout_editor_absoluteY="446dp" />
+
+        <TextView
+            android:id="@+id/textView11"
+            android:layout_width="377dp"
+            android:layout_height="113dp"
+            android:text="Betel leaves may help in relieving headaches, fighting against cancer, healing wounds, may reduce gastric ulcers, diabetes, and allergies. What are the medicinal properties of betel leaves? Betel leaves may have anti-cancer, antioxidant, anti-allergic, anti-fungal, anti-diabetic, and antimicrobial properties."
+            android:textColor="#000000"
+            android:textSize="15sp"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="489dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
+
